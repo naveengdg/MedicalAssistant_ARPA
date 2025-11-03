@@ -1,0 +1,545 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:isactr="http://schemas.uipath.com/workflow/integration-service-activities/isactr" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:ue="clr-namespace:UiPath.Excel;assembly=UiPath.Excel.Activities" xmlns:ueab="clr-namespace:UiPath.Excel.Activities.Business;assembly=UiPath.Excel.Activities" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uiascb="clr-namespace:UiPath.IntegrationService.Activities.SWEntities.C535C41D0C8_v2_sub_generateChatCompletion_Create.Bundle;assembly=C535C41D0C8_v2_sub_g.uRCi121BrfA15DdCt2SaGBD1" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Models.FilterBuilder</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Models</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Helpers.TypeDetailsCustomization</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Activities</x:String>
+      <x:String>UiPath.Platform.Activities</x:String>
+      <x:String>System.Numerics</x:String>
+      <x:String>System.Text.RegularExpressions</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>UiPath.Excel.Model</x:String>
+      <x:String>UiPath.Excel.Activities.Business</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.DataTableUtilities</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Reflection.MetadataLoadContext</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>NPOI.Core</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.IntegrationService.Activities.Runtime</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>C535C41D0C8_v2_sub_g.uRCi121BrfA15DdCt2SaGBD1</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>System.Text.RegularExpressions</AssemblyReference>
+      <AssemblyReference>System.CodeDom</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Forms</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Core</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1146.4,6000" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <Sequence DisplayName="Main" sap:VirtualizedContainerService.HintSize="803.2,5976.8" sap2010:WorkflowViewState.IdRef="Sequence_2">
+      <Sequence.Variables>
+        <Variable x:TypeArguments="x:String" Name="strName" />
+        <Variable x:TypeArguments="x:Int32" Name="strAge" />
+        <Variable x:TypeArguments="x:String" Name="strGender" />
+        <Variable x:TypeArguments="x:String" Name="strSymptoms" />
+        <Variable x:TypeArguments="x:String" Name="genAIResponse" />
+        <Variable x:TypeArguments="sd:DataTable" Name="availableSlotsTable" />
+        <Variable x:TypeArguments="sd:DataTable" Name="schedulesTable" />
+        <Variable x:TypeArguments="x:String" Name="slotInfo" />
+        <Variable x:TypeArguments="x:Int32" Name="CurrentIndex" />
+        <Variable x:TypeArguments="x:String" Name="selectedSlot" />
+        <Variable x:TypeArguments="x:Int32" Name="slotIndex" />
+      </Sequence.Variables>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <ui:InputDialog Options="{x:Null}" OptionsString="{x:Null}" DisplayName="Input Dialog" sap:VirtualizedContainerService.HintSize="769.6,273.6" sap2010:WorkflowViewState.IdRef="InputDialog_1" IsPassword="False" Label="Enter Your Name" Title="Name" TopMost="False">
+        <ui:InputDialog.Result>
+          <OutArgument x:TypeArguments="x:String">[strName]</OutArgument>
+        </ui:InputDialog.Result>
+      </ui:InputDialog>
+      <ui:InputDialog Options="{x:Null}" OptionsString="{x:Null}" DisplayName="Input Dialog" sap:VirtualizedContainerService.HintSize="769.6,273.6" sap2010:WorkflowViewState.IdRef="InputDialog_2" IsPassword="False" Label="Enter Your Age" Title="Age" TopMost="False">
+        <ui:InputDialog.Result>
+          <OutArgument x:TypeArguments="x:Int32">[strAge]</OutArgument>
+        </ui:InputDialog.Result>
+      </ui:InputDialog>
+      <ui:InputDialog Options="{x:Null}" DisplayName="Input Dialog" sap:VirtualizedContainerService.HintSize="769.6,327.2" sap2010:WorkflowViewState.IdRef="InputDialog_3" IsPassword="False" Label="Enter Your Gender" OptionsString="Male;Female" Title="Gender" TopMost="False">
+        <ui:InputDialog.Result>
+          <OutArgument x:TypeArguments="x:String">[strGender]</OutArgument>
+        </ui:InputDialog.Result>
+      </ui:InputDialog>
+      <ui:InputDialog Options="{x:Null}" OptionsString="{x:Null}" DisplayName="Input Dialog" sap:VirtualizedContainerService.HintSize="769.6,273.6" sap2010:WorkflowViewState.IdRef="InputDialog_4" IsPassword="False" Label="Enter the Symptoms" Title="Symtomps" TopMost="False">
+        <ui:InputDialog.Result>
+          <OutArgument x:TypeArguments="x:String">[strSymptoms]</OutArgument>
+        </ui:InputDialog.Result>
+      </ui:InputDialog>
+      <isactr:ConnectorActivity Configuration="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" ConnectionId="335eb7bd-f702-4503-be1a-5a535c41d0c8" DisplayName="Content Generation" sap:VirtualizedContainerService.HintSize="769.6,424" sap2010:WorkflowViewState.IdRef="ConnectorActivity_1" UiPathActivityTypeId="aba52a00-4c05-318d-8f99-5ad924b2f277">
+        <isactr:ConnectorActivity.FieldObjects>
+          <isactr:FieldObject Name="modelName" Type="FieldArgument">
+            <isactr:FieldObject.Value>
+              <InArgument x:TypeArguments="x:String">gpt-4o-2024-11-20</InArgument>
+            </isactr:FieldObject.Value>
+          </isactr:FieldObject>
+          <isactr:FieldObject Name="prompt" Type="FieldArgument">
+            <isactr:FieldObject.Value>
+              <InArgument x:TypeArguments="x:String">["Analyze the following patient's Detail. Age:" + strAge.ToString + " Gender:" + strGender + " Symptoms:" + strSymptoms + " First, classify severity as 'Low' or 'High' only."]</InArgument>
+            </isactr:FieldObject.Value>
+          </isactr:FieldObject>
+          <isactr:FieldObject Name="isPIIEnabled" Type="FieldArgument">
+            <isactr:FieldObject.Value>
+              <InArgument x:TypeArguments="x:Boolean">False</InArgument>
+            </isactr:FieldObject.Value>
+          </isactr:FieldObject>
+          <isactr:FieldObject Name="isFilterPIIEnabled" Type="FieldArgument" />
+          <isactr:FieldObject Name="languageCode" Type="FieldArgument" />
+          <isactr:FieldObject Name="piiEntityCategories_array" Type="FieldArgument" />
+          <isactr:FieldObject Name="confidenceThreshold" Type="FieldArgument" />
+          <isactr:FieldObject Name="topK" Type="FieldArgument" />
+          <isactr:FieldObject Name="contextGrounding" Type="FieldArgument">
+            <isactr:FieldObject.Value>
+              <InArgument x:TypeArguments="x:String">None</InArgument>
+            </isactr:FieldObject.Value>
+          </isactr:FieldObject>
+          <isactr:FieldObject Name="_file" Type="FieldArgument" />
+          <isactr:FieldObject Name="folderKey" Type="FieldArgument" />
+          <isactr:FieldObject Name="topP" Type="FieldArgument" />
+          <isactr:FieldObject Name="indexID" Type="FieldArgument" />
+          <isactr:FieldObject Name="numberOfResults" Type="FieldArgument" />
+          <isactr:FieldObject Name="top_p" Type="FieldArgument">
+            <isactr:FieldObject.Value>
+              <InArgument x:TypeArguments="x:Int64">1</InArgument>
+            </isactr:FieldObject.Value>
+          </isactr:FieldObject>
+          <isactr:FieldObject Name="instruction" Type="FieldArgument">
+            <isactr:FieldObject.Value>
+              <InArgument x:TypeArguments="x:String">You are a helpful Medical assistant</InArgument>
+            </isactr:FieldObject.Value>
+          </isactr:FieldObject>
+          <isactr:FieldObject Name="max_tokens" Type="FieldArgument">
+            <isactr:FieldObject.Value>
+              <InArgument x:TypeArguments="x:Int64" />
+            </isactr:FieldObject.Value>
+          </isactr:FieldObject>
+          <isactr:FieldObject Name="temperature" Type="FieldArgument">
+            <isactr:FieldObject.Value>
+              <InArgument x:TypeArguments="x:Double">0</InArgument>
+            </isactr:FieldObject.Value>
+          </isactr:FieldObject>
+          <isactr:FieldObject Name="frequency_penalty" Type="FieldArgument">
+            <isactr:FieldObject.Value>
+              <InArgument x:TypeArguments="x:Int64">0</InArgument>
+            </isactr:FieldObject.Value>
+          </isactr:FieldObject>
+          <isactr:FieldObject Name="presence_penalty" Type="FieldArgument">
+            <isactr:FieldObject.Value>
+              <InArgument x:TypeArguments="x:Int64">0</InArgument>
+            </isactr:FieldObject.Value>
+          </isactr:FieldObject>
+          <isactr:FieldObject Name="n" Type="FieldArgument">
+            <isactr:FieldObject.Value>
+              <InArgument x:TypeArguments="x:Int64">1</InArgument>
+            </isactr:FieldObject.Value>
+          </isactr:FieldObject>
+          <isactr:FieldObject Name="_stop" Type="FieldArgument">
+            <isactr:FieldObject.Value>
+              <InArgument x:TypeArguments="x:String" />
+            </isactr:FieldObject.Value>
+          </isactr:FieldObject>
+          <isactr:FieldObject Name="out_text" Type="FieldArgument">
+            <isactr:FieldObject.Value>
+              <OutArgument x:TypeArguments="x:String">[genAIResponse]</OutArgument>
+            </isactr:FieldObject.Value>
+          </isactr:FieldObject>
+          <isactr:FieldObject Name="out_maskedText" Type="FieldArgument">
+            <isactr:FieldObject.Value>
+              <OutArgument x:TypeArguments="x:String" />
+            </isactr:FieldObject.Value>
+          </isactr:FieldObject>
+          <isactr:FieldObject Name="Jit_v2_sub_generateChatCompletion" Type="FieldArgument">
+            <isactr:FieldObject.Value>
+              <OutArgument x:TypeArguments="uiascb:v2_sub_generateChatCompletion_Create" />
+            </isactr:FieldObject.Value>
+          </isactr:FieldObject>
+          <isactr:FieldObject Name="out_contextGroundingCitationsString" Type="FieldArgument">
+            <isactr:FieldObject.Value>
+              <OutArgument x:TypeArguments="x:String" />
+            </isactr:FieldObject.Value>
+          </isactr:FieldObject>
+        </isactr:ConnectorActivity.FieldObjects>
+      </isactr:ConnectorActivity>
+      <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="769.6,117.6" sap2010:WorkflowViewState.IdRef="MessageBox_1" Text="[genAIResponse]" />
+      <If Condition="[genAIResponse.ToLower = &quot;low&quot;]" sap:VirtualizedContainerService.HintSize="769.6,4204" sap2010:WorkflowViewState.IdRef="If_1">
+        <If.Then>
+          <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="416,592.8" sap2010:WorkflowViewState.IdRef="Sequence_3">
+            <Sequence.Variables>
+              <Variable x:TypeArguments="x:String" Name="strSugessions" />
+            </Sequence.Variables>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <isactr:ConnectorActivity Configuration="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" ConnectionId="335eb7bd-f702-4503-be1a-5a535c41d0c8" DisplayName="Content Generation" sap:VirtualizedContainerService.HintSize="382.4,424" sap2010:WorkflowViewState.IdRef="ConnectorActivity_2" UiPathActivityTypeId="aba52a00-4c05-318d-8f99-5ad924b2f277">
+              <isactr:ConnectorActivity.FieldObjects>
+                <isactr:FieldObject Name="modelName" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <InArgument x:TypeArguments="x:String">gpt-4o-mini-2024-07-18</InArgument>
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+                <isactr:FieldObject Name="prompt" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <InArgument x:TypeArguments="x:String">["Analyze the patient details"+vbCrLf + "Age: " + strAge.ToString + vbCrLf + "Gender: " + strGender + vbCrLf + "Symptoms: " + strSymptoms +"suggest 2-3 safe over-the-counter medications with dosages (e.g., 'paracetamol 200mg every 6 hours')."]</InArgument>
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+                <isactr:FieldObject Name="isPIIEnabled" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <InArgument x:TypeArguments="x:Boolean">False</InArgument>
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+                <isactr:FieldObject Name="isFilterPIIEnabled" Type="FieldArgument" />
+                <isactr:FieldObject Name="languageCode" Type="FieldArgument" />
+                <isactr:FieldObject Name="piiEntityCategories_array" Type="FieldArgument" />
+                <isactr:FieldObject Name="confidenceThreshold" Type="FieldArgument" />
+                <isactr:FieldObject Name="topK" Type="FieldArgument" />
+                <isactr:FieldObject Name="contextGrounding" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <InArgument x:TypeArguments="x:String">None</InArgument>
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+                <isactr:FieldObject Name="_file" Type="FieldArgument" />
+                <isactr:FieldObject Name="folderKey" Type="FieldArgument" />
+                <isactr:FieldObject Name="topP" Type="FieldArgument" />
+                <isactr:FieldObject Name="indexID" Type="FieldArgument" />
+                <isactr:FieldObject Name="numberOfResults" Type="FieldArgument" />
+                <isactr:FieldObject Name="top_p" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <InArgument x:TypeArguments="x:Int64">1</InArgument>
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+                <isactr:FieldObject Name="instruction" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <InArgument x:TypeArguments="x:String">You are a friendly Medical assistant Give the medication according to India conditions</InArgument>
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+                <isactr:FieldObject Name="max_tokens" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <InArgument x:TypeArguments="x:Int64" />
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+                <isactr:FieldObject Name="temperature" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <InArgument x:TypeArguments="x:Double">0</InArgument>
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+                <isactr:FieldObject Name="frequency_penalty" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <InArgument x:TypeArguments="x:Int64">0</InArgument>
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+                <isactr:FieldObject Name="presence_penalty" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <InArgument x:TypeArguments="x:Int64">0</InArgument>
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+                <isactr:FieldObject Name="n" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <InArgument x:TypeArguments="x:Int64">1</InArgument>
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+                <isactr:FieldObject Name="_stop" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <InArgument x:TypeArguments="x:String" />
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+                <isactr:FieldObject Name="out_text" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <OutArgument x:TypeArguments="x:String">[strSugessions]</OutArgument>
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+                <isactr:FieldObject Name="out_maskedText" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <OutArgument x:TypeArguments="x:String" />
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+                <isactr:FieldObject Name="Jit_v2_sub_generateChatCompletion" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <OutArgument x:TypeArguments="uiascb:v2_sub_generateChatCompletion_Create" />
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+                <isactr:FieldObject Name="out_contextGroundingCitationsString" Type="FieldArgument">
+                  <isactr:FieldObject.Value>
+                    <OutArgument x:TypeArguments="x:String" />
+                  </isactr:FieldObject.Value>
+                </isactr:FieldObject>
+              </isactr:ConnectorActivity.FieldObjects>
+            </isactr:ConnectorActivity>
+            <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="382.4,108.8" sap2010:WorkflowViewState.IdRef="MessageBox_4" Text="[strSugessions]" />
+          </Sequence>
+        </If.Then>
+        <If.Else>
+          <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="736,3449.6" sap2010:WorkflowViewState.IdRef="Sequence_4">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <ueab:ExcelProcessScopeX DisplayAlerts="{x:Null}" ExistingProcessAction="{x:Null}" FileConflictResolution="{x:Null}" LaunchMethod="{x:Null}" LaunchTimeout="{x:Null}" MacroSettings="{x:Null}" ProcessMode="{x:Null}" ShowExcelWindow="{x:Null}" DisplayName="Excel Process Scope" sap:VirtualizedContainerService.HintSize="702.4,1280.8" sap2010:WorkflowViewState.IdRef="ExcelProcessScopeX_1">
+              <ueab:ExcelProcessScopeX.Body>
+                <ActivityAction x:TypeArguments="ui:IExcelProcess">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="ui:IExcelProcess" Name="ExcelProcessScopeTag" />
+                  </ActivityAction.Argument>
+                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="601.6,1162.4" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <ueab:ExcelApplicationCard Password="{x:Null}" ReadFormatting="{x:Null}" SensitivityLabel="{x:Null}" DisplayName="Use Excel File" sap:VirtualizedContainerService.HintSize="568,1102.4" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_1" ResizeWindow="None" SensitivityOperation="None" WorkbookPath="DoctorSchedule.xlsx">
+                      <ueab:ExcelApplicationCard.Body>
+                        <ActivityAction x:TypeArguments="ue:IWorkbookQuickHandle">
+                          <ActivityAction.Argument>
+                            <DelegateInArgument x:TypeArguments="ue:IWorkbookQuickHandle" Name="Excel" />
+                          </ActivityAction.Argument>
+                          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="534.4,809.6" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <ueab:ReadRangeX DisplayName="Read Range" sap:VirtualizedContainerService.HintSize="500.8,201.6" sap2010:WorkflowViewState.IdRef="ReadRangeX_1" Range="[Excel.Sheet(&quot;Sheet1&quot;)]" SaveTo="[schedulesTable]" />
+                            <ui:FilterDataTable DataTable="[schedulesTable]" DisplayName="Filter Data Table" FilterRowsMode="Keep" sap:VirtualizedContainerService.HintSize="500.8,194.4" sap2010:WorkflowViewState.IdRef="FilterDataTable_2" OutputDataTable="[availableSlotsTable]" SelectColumnsMode="Remove">
+                              <ui:FilterDataTable.Filters>
+                                <scg:List x:TypeArguments="ui:FilterOperationArgument" Capacity="4">
+                                  <ui:FilterOperationArgument BooleanOperator="And" Operator="EQ">
+                                    <ui:FilterOperationArgument.Column>
+                                      <InArgument x:TypeArguments="x:String">["Status"]</InArgument>
+                                    </ui:FilterOperationArgument.Column>
+                                    <ui:FilterOperationArgument.Operand>
+                                      <InArgument x:TypeArguments="x:String">["Available"]</InArgument>
+                                    </ui:FilterOperationArgument.Operand>
+                                  </ui:FilterOperationArgument>
+                                </scg:List>
+                              </ui:FilterDataTable.Filters>
+                              <ui:FilterDataTable.SelectColumns>
+                                <scg:List x:TypeArguments="InArgument" Capacity="4">
+                                  <x:Null />
+                                </scg:List>
+                              </ui:FilterDataTable.SelectColumns>
+                            </ui:FilterDataTable>
+                            <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="[CurrentIndex]" DataTable="[availableSlotsTable]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="500.8,353.6" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
+                              <ui:ForEachRow.Body>
+                                <ActivityAction x:TypeArguments="sd:DataRow">
+                                  <ActivityAction.Argument>
+                                    <DelegateInArgument x:TypeArguments="sd:DataRow" Name="row" />
+                                  </ActivityAction.Argument>
+                                  <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="467.2,164.8" sap2010:WorkflowViewState.IdRef="Sequence_7">
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                    <Assign sap:VirtualizedContainerService.HintSize="433.6,104.8" sap2010:WorkflowViewState.IdRef="Assign_1">
+                                      <Assign.To>
+                                        <OutArgument x:TypeArguments="x:String">[slotInfo]</OutArgument>
+                                      </Assign.To>
+                                      <Assign.Value>
+                                        <InArgument x:TypeArguments="x:String">[slotInfo + (CurrentIndex + 1).ToString + ": " + row("DoctorName").ToString + " (" + row("Specialization").ToString + ") on " + row("Date").ToString + " at " + row("TimeSlot").ToString + vbCrLf]</InArgument>
+                                      </Assign.Value>
+                                    </Assign>
+                                  </Sequence>
+                                </ActivityAction>
+                              </ui:ForEachRow.Body>
+                            </ui:ForEachRow>
+                          </Sequence>
+                        </ActivityAction>
+                      </ueab:ExcelApplicationCard.Body>
+                    </ueab:ExcelApplicationCard>
+                  </Sequence>
+                </ActivityAction>
+              </ueab:ExcelProcessScopeX.Body>
+            </ueab:ExcelProcessScopeX>
+            <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="702.4,117.6" sap2010:WorkflowViewState.IdRef="MessageBox_5" Text="[&quot;Severity is high. Available doctor slots:&quot; + vbCrLf + slotInfo + vbCrLf + &quot;Enter the slot number to book, or 'Cancel' to exit.&quot;]" />
+            <ui:InputDialog Options="{x:Null}" OptionsString="{x:Null}" DisplayName="Input Dialog" sap:VirtualizedContainerService.HintSize="702.4,273.6" sap2010:WorkflowViewState.IdRef="InputDialog_5" IsPassword="False" Label="Enter slot number (e.g., 1) or 'Cancel':" Title="Book Slot" TopMost="False">
+              <ui:InputDialog.Result>
+                <OutArgument x:TypeArguments="x:String">[selectedSlot]</OutArgument>
+              </ui:InputDialog.Result>
+            </ui:InputDialog>
+            <If Condition="[selectedSlot.ToLower = &quot;cancel&quot;]" sap:VirtualizedContainerService.HintSize="702.4,1717.6" sap2010:WorkflowViewState.IdRef="If_2">
+              <If.Then>
+                <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="416,168.8" sap2010:WorkflowViewState.IdRef="Sequence_8">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="382.4,108.8" sap2010:WorkflowViewState.IdRef="MessageBox_9" Text="[&quot;Booking Cancelled&quot;]" />
+                </Sequence>
+              </If.Then>
+              <If.Else>
+                <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="668.8,1387.2" sap2010:WorkflowViewState.IdRef="Sequence_11">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <Assign sap:VirtualizedContainerService.HintSize="635.2,113.6" sap2010:WorkflowViewState.IdRef="Assign_3">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="x:Int32">[slotIndex]</OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="x:Int32">[CInt(selectedSlot)]</InArgument>
+                    </Assign.Value>
+                  </Assign>
+                  <If Condition="[slotIndex &gt;= 0 AndAlso slotIndex &lt; availableSlotsTable.Rows.Count]" sap:VirtualizedContainerService.HintSize="635.2,1213.6" sap2010:WorkflowViewState.IdRef="If_4">
+                    <If.Then>
+                      <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="601.6,883.2" sap2010:WorkflowViewState.IdRef="Sequence_14">
+                        <Sequence.Variables>
+                          <Variable x:TypeArguments="x:String" Name="selectedExcelRow" />
+                        </Sequence.Variables>
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <ueab:ExcelProcessScopeX DisplayAlerts="{x:Null}" ExistingProcessAction="{x:Null}" FileConflictResolution="{x:Null}" LaunchMethod="{x:Null}" LaunchTimeout="{x:Null}" MacroSettings="{x:Null}" ProcessMode="{x:Null}" ShowExcelWindow="{x:Null}" DisplayName="Excel Process Scope" sap:VirtualizedContainerService.HintSize="568,714.4" sap2010:WorkflowViewState.IdRef="ExcelProcessScopeX_3">
+                          <ueab:ExcelProcessScopeX.Body>
+                            <ActivityAction x:TypeArguments="ui:IExcelProcess">
+                              <ActivityAction.Argument>
+                                <DelegateInArgument x:TypeArguments="ui:IExcelProcess" Name="ExcelProcessScopeTag" />
+                              </ActivityAction.Argument>
+                              <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="534.4,596" sap2010:WorkflowViewState.IdRef="Sequence_16">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <ueab:ExcelApplicationCard Password="{x:Null}" ReadFormatting="{x:Null}" SensitivityLabel="{x:Null}" DisplayName="Use Excel File" sap:VirtualizedContainerService.HintSize="500.8,536" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_3" ResizeWindow="None" SensitivityOperation="None" WorkbookPath="DoctorSchedule.xlsx">
+                                  <ueab:ExcelApplicationCard.Body>
+                                    <ActivityAction x:TypeArguments="ue:IWorkbookQuickHandle">
+                                      <ActivityAction.Argument>
+                                        <DelegateInArgument x:TypeArguments="ue:IWorkbookQuickHandle" Name="Excel" />
+                                      </ActivityAction.Argument>
+                                      <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="467.2,243.2" sap2010:WorkflowViewState.IdRef="Sequence_15">
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                        <ueab:WriteCellX Cell="[Excel.Sheet(&quot;Sheet1&quot;).Cell(&quot;E&quot; + slotIndex.ToString)]" DisplayName="Write Cell" sap:VirtualizedContainerService.HintSize="433.6,183.2" sap2010:WorkflowViewState.IdRef="WriteCellX_2" Value="[&quot;Booked&quot;]" />
+                                      </Sequence>
+                                    </ActivityAction>
+                                  </ueab:ExcelApplicationCard.Body>
+                                </ueab:ExcelApplicationCard>
+                              </Sequence>
+                            </ActivityAction>
+                          </ueab:ExcelProcessScopeX.Body>
+                        </ueab:ExcelProcessScopeX>
+                        <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="568,108.8" sap2010:WorkflowViewState.IdRef="MessageBox_10" Text="[&quot;Slot booked successfully for &quot; + availableSlotsTable.Rows(slotIndex)(&quot;DoctorName&quot;).ToString + &quot; (&quot; + availableSlotsTable.Rows(slotIndex)(&quot;Specialization&quot;).ToString + &quot;) on &quot; + availableSlotsTable.Rows(slotIndex)(&quot;Date&quot;).ToString + &quot; at &quot; + availableSlotsTable.Rows(slotIndex)(&quot;TimeSlot&quot;).ToString + &quot;.&quot;]" />
+                      </Sequence>
+                    </If.Then>
+                    <If.Else>
+                      <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="416,168.8" sap2010:WorkflowViewState.IdRef="Sequence_17">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="382.4,108.8" sap2010:WorkflowViewState.IdRef="MessageBox_11" Text="[&quot;Invalid slot number.&quot;]" />
+                      </Sequence>
+                    </If.Else>
+                  </If>
+                </Sequence>
+              </If.Else>
+            </If>
+          </Sequence>
+        </If.Else>
+      </If>
+    </Sequence>
+  </Sequence>
+</Activity>
